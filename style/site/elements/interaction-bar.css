@@ -1,0 +1,9 @@
+html.supportsGridLayout #main-container #vpContentContainer:not(.premiumLocked) #hd-leftColVideoPage .video-wrapper .video-actions-menu .allActionsContainer {
+    position: fixed;
+    z-index: 200;
+    background: #3f3f3f;
+    padding: 25px;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+}

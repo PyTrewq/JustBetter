@@ -1,0 +1,132 @@
+.networkBarWrapper {display: none !important;}
+@supports (display:grid) {
+    html.supportsGridLayout #header #headerWrapper #headerContainer .headerContainerColumn.withSearch div.uploadBtnContentSpicevids {
+        margin-left: 20px;
+        position: relative;
+        display: none;
+    }
+}
+
+.abAlertShown #abAlert .abAlertInner {
+    text-align: center;
+    display: none;
+    background: #1b1b1b;
+}
+
+.video-action-sub-tab.addToStream li .wrap .phimage, ul.videos li .wrap .phimage {
+    position: relative;
+    border-radius: 7px !important;
+}
+
+.mgp_overlayText.mgp_link.mgp_noBorder.mgp_closable {
+    display: none !important;
+}
+
+@media only screen and (max-width: 1350px) {
+    html.supportsGridLayout #recommendations ul.recommendedContainerLoseOne.videos li.sniperModeEngaged {
+        grid-column: 3 / span 2;
+        grid-row: 1 / span 2;
+        display: none;
+    }
+}
+
+.dvdList li a span, .popularCategoryList li a span, .popularSectionList li a span, .recommendedCategoryList li a span {
+    color: white !important;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.8), #0000) !important;
+}
+
+@supports (display:grid) {
+    html.supportsGridLayout #header #headerMenuContainer #headerMainMenuInner ul#headerMainMenu>li .wideDropdown.categories .innerDropdown .leftPanel {
+        background: transparent !important;
+    }
+}
+
+.mgp_seekbar .mgp_hotspotsFill {
+    opacity: 0.3 !important;
+}
+
+#header {border-bottom: 0px solid #151515 !important;}
+
+.externalLinkButton {
+    display: none !important;
+}
+.mgp_seekbar .mgp_buffer {
+    background: #6d6d6d1c !important;
+}
+
+
+.mgp_hideControls .mgp_bottom-controls {
+    background: linear-gradient(to top, rgb(0 0 0 / 82%), #0000) !important;
+}
+
+.dvdList li a img, .popularCategoryList li a img, .popularSectionList li a img, .recommendedCategoryList li a img {
+    border-radius: 4px !important;
+}
+
+.sectionChannelsWrapper .channelPornstars li.performerCard .wrap a img {
+    border-radius: 5px !important;
+}
+
+#channelsProfile .header .cover img {
+    border-radius: 10px 10px 0px 0px !important;
+}
+
+.latestThumbDesign ul.videos li .wrap .marker-overlays .bgShadeEffect {
+    background: rgb(0 0 0 / 91%) !important;
+    padding: 4px 7px !important;
+    margin: 0 0 2px 1px !important;
+    border-radius: 5px !important;
+}
+
+#welcome {
+    padding: 1px 0 15px;
+    margin-top: 10px;
+    display: none;
+}
+
+.videosFiltersSortingWrapper .excludeAll-categoriesMenu .videoFilterOptions ul li.active, .videosFiltersSortingWrapper .excludeAll-categoriesMenu .videoFilterOptions ul li.active:hover, .videosFiltersSortingWrapper .filtersMenu .videoFilterOptions ul li.active, .videosFiltersSortingWrapper .filtersMenu .videoFilterOptions ul li.active:hover, .videosFiltersSortingWrapper .includeAll-categoriesMenu .videoFilterOptions ul li.active, .videosFiltersSortingWrapper .includeAll-categoriesMenu .videoFilterOptions ul li.active:hover {
+    border-radius: 10px;
+    border: 1px solid var(--ph-accent-color) !important;
+}
+
+.sliderWrapper .slider .ui-slider-range {
+    position: absolute;
+    z-index: 1;
+    font-size: .7em;
+    display: block;
+    border: 0;
+    background: var(--ph-accent-color) !important;
+}
+
+.videosFiltersSortingWrapper .excludeAll-categoriesMenu .videoFiltersBtnsWrap .saveFilter, .videosFiltersSortingWrapper .filtersMenu .videoFiltersBtnsWrap .saveFilter, .videosFiltersSortingWrapper .includeAll-categoriesMenu .videoFiltersBtnsWrap .saveFilter {
+    width: calc(60% - 10px);
+    background-color: var(--ph-accent-color) !important;
+}
+
+#countryRedirectMessage {
+    display: none !important;
+}
+
+#header #headerContainer #topRightProfileMenu .menuWrapper.updatedUserMenu .topUserOptions a:hover .iconHolder {
+    background-color: #212121 !important;
+}
+
+#adsContainer {
+    display: none !important;
+}
+
+aside#leftMenu div.menuSection .menuLinkDiv {
+    display: none !important;
+}
+
+.video-action-sub-tab.addToStream.user-playlist .linkWrapper .playlist-videos, ul.videos.user-playlist .linkWrapper .playlist-videos {
+    background: linear-gradient(to left, rgba(0, 0, 0, 1.8), #0000) !important;
+}
+
+.footer-title {
+    display: none !important;
+}
+
+.video-action-sub-tab.addToStream.user-playlist .linkWrapper .borderLink, ul.videos.user-playlist .linkWrapper .borderLink {
+    border: 1px solid #33333300 !important;
+}

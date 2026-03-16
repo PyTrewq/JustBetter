@@ -1,0 +1,5 @@
+.uploadBtnContent, 
+.menu.item-7.community.smallerTxtSize,
+#headerContainer .uploadBtnContent {
+    display: none !important;
+}

@@ -1,0 +1,6 @@
+.latestThumbDesign ul.videos li .wrap .thumbnail-info-wrapper .vidTitleWrapper {
+    display: none !important;
+    justify-content: space-between;
+    width: 100%;
+    position: relative;
+}

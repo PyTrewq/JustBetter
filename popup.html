@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="style/extension/popup.css">
+</head>
+<body>
+  <img src="logo.png" style="display:block;margin:10px auto 5px;height:40px;">
+  <p style="text-align:center;color:#555;font-size:11px;margin:0 0 20px;">A more personalized and enriched experience</p>
+
+  <!-- Video Downloader -->
+  <div class="category collapsed" id="cat-downloader">
+    <div class="category-header">
+      <span>Video Downloader</span>
+      <i>▼</i>
+    </div>
+    <div class="category-content">
+      <div id="no-video-msg" style="text-align: center; color: var(--text-dim); padding: 10px;">
+        No video detected on this page.
+      </div>
+      <div id="video-detected" style="display: none;">
+        <div style="display: flex; gap: 10px; align-items: flex-start;">
+          <img id="dl-thumb" src="" style="width: 120px; border-radius: 8px; border: 1px solid #333;">
+          <div style="flex: 1;">
+            <div id="dl-title" style="font-size: 13px; font-weight: bold; margin-bottom: 8px; line-height: 1.2;">Video Title</div>
+            <button id="btn-download-hls" class="btn-upload" style="width: 100%; margin-top: 5px;">Download HLS</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+    <!-- Manage Website -->
+  <div class="category collapsed" id="cat-manage">
+    <div class="category-header">
+      <span>Manage Website</span>
+      <i>▼</i>
+    </div>
+    <div class="category-content">
+
+      <!-- PIN -->
+      <div class="manage-section">
+        <label class="setting-item" for="pinEnabled">
+          <span>PIN Lock</span>
+          <div class="toggle" id="toggle-pinEnabled"><div class="knob"></div></div>
+          <input type="checkbox" id="pinEnabled">
+        </label>
+        <p class="setting-hint">Requires a 4-digit PIN to access the site.</p>
+        <div id="pin-setup" style="display:none;">
+          <div class="pin-input-row">
+            <input class="pin-digit" type="password" maxlength="1" inputmode="numeric">
+            <input class="pin-digit" type="password" maxlength="1" inputmode="numeric">
+            <input class="pin-digit" type="password" maxlength="1" inputmode="numeric">
+            <input class="pin-digit" type="password" maxlength="1" inputmode="numeric">
+          </div>
+          <button class="btn-save-pin" id="savePin">Save PIN</button>
+          <p class="pin-status" id="pinStatus"></p>
+        </div>
+        <div class="setting-item" style="margin-top:4px;">
+          <span style="font-size:12px;color:var(--text-dim)">Cache duration</span>
+          <div style="display:flex;align-items:center;gap:6px;">
+            <input type="number" id="pinCacheDuration" min="1" max="1440" value="15" class="pin-cache-input">
+            <span style="font-size:12px;color:var(--text-dim)">min</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="manage-divider"></div>
+
+      <!-- Block Website -->
+      <div class="manage-section">
+        <label class="setting-item" for="blockWebsite">
+          <span>Block Website</span>
+          <div class="toggle" id="toggle-blockWebsite"><div class="knob"></div></div>
+          <input type="checkbox" id="blockWebsite">
+        </label>
+        <p class="setting-hint">Shows an encouragement message instead of the site.</p>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Content Settings -->
+  <div class="category" id="cat-filters">
+    <div class="category-header">
+      <span>Content</span>
+      <i>▼</i>
+    </div>
+    <div class="category-content">
+      <label class="setting-item" for="hideWatched">
+        <span>Hide watched videos</span>
+        <div class="toggle" id="toggle-hideWatched">
+          <div class="knob"></div>
+        </div>
+        <input type="checkbox" id="hideWatched">
+      </label>
+      <label class="setting-item" for="hideTitles">
+        <span>Hide titles</span>
+        <div class="toggle" id="toggle-hideTitles">
+          <div class="knob"></div>
+        </div>
+        <input type="checkbox" id="hideTitles">
+      </label>
+      <label class="setting-item" for="hideViews">
+        <span>Hide view count</span>
+        <div class="toggle" id="toggle-hideViews">
+          <div class="knob"></div>
+        </div>
+        <input type="checkbox" id="hideViews">
+      </label>
+      <label class="setting-item" for="hideComments">
+        <span>Hide comments</span>
+        <div class="toggle" id="toggle-hideComments">
+          <div class="knob"></div>
+        </div>
+        <input type="checkbox" id="hideComments">
+      </label>
+    </div>
+  </div>
+
+  <!-- Keywords -->
+  <div class="category collapsed" id="cat-keywords">
+    <div class="category-header">
+      <span>Blocked Keywords</span>
+      <i>▼</i>
+    </div>
+    <div class="category-content">
+      <div class="tag-list" id="tagList"></div>
+      <div class="add-row">
+        <input type="text" id="keywordInput" placeholder="Add keyword...">
+        <button id="addBtn">ADD</button>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- Theme Styles -->
+  <div class="category collapsed" id="cat-style">
+    <div class="category-header">
+      <span>Website Themes</span>
+      <i>▼</i>
+    </div>
+    <div class="category-content">
+      <select id="themeSelector" class="theme-selector">
+        <option value="">None</option>
+        <option value="Default" selected>Default (Orange)</option>
+        <option value="Midnight">Midnight (Blue)</option>
+        <option value="Ruby">Ruby (Red)</option>
+        <option value="Forest">Forest (Green)</option>
+        <option value="Amethyst">Amethyst (Purple)</option>
+      </select>
+    </div>
+  </div>
+
+  <!-- Customization -->
+  <div class="category collapsed" id="cat-theme">
+    <div class="category-header">
+      <span>Customization</span>
+      <i>▼</i>
+    </div>
+    <div class="category-content">
+      <label class="setting-item" for="spectatorMode">
+        <span>Spectator Mode</span>
+        <div class="toggle" id="toggle-spectatorMode">
+          <div class="knob"></div>
+        </div>
+        <input type="checkbox" id="spectatorMode">
+      </label>
+      <p class="setting-hint">Only hides creator-dedicated buttons.</p>
+      <label class="setting-item" for="stickyNavbar">
+        <span>Force Navbar</span>
+        <div class="toggle" id="toggle-stickyNavbar">
+          <div class="knob"></div>
+        </div>
+        <input type="checkbox" id="stickyNavbar">
+      </label>
+      <p class="setting-hint">Always keeps the navbar visible.</p>
+      <div class="avatar-picker">
+        <div class="preview-container" id="avatarPreview">
+          <span style="color: #444; font-size: 20px;">+</span>
+        </div>
+        <div class="avatar-controls">
+          <span style="font-size: 13px; color: var(--text-dim)">Profile Avatar</span>
+          <button class="btn-upload" id="uploadBtn">Upload</button>
+          <button class="btn-reset" id="resetAvatar">Reset</button>
+        </div>
+        <input type="file" id="avatarInput" accept="image/*">
+      </div>
+    </div>
+  </div>
+
+
+  <!-- Statistics -->
+  <div class="category collapsed" id="cat-stats">
+    <div class="category-header">
+      <span>Statistics</span>
+      <i>▼</i>
+    </div>
+    <div class="category-content">
+      <div class="stat-grid">
+        <div class="stat-card">
+          <div class="stat-value" id="stat-videos">0</div>
+          <div class="stat-label">Videos watched</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-value" id="stat-time">0m</div>
+          <div class="stat-label">Time watched</div>
+        </div>
+      </div>
+      <button class="btn-reset-stats" id="resetStats">Reset statistics</button>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

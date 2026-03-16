@@ -1,0 +1,402 @@
+/* Theme Dark Blue */
+html {
+    --ph-bg-color: #101010;
+    --ph-text-color: #ffffff;
+    --ph-accent-color: #0050b3;
+    --ph-border-color: #0050b3;
+    --logo-url: url(https://iili.io/qGfpKe1.md.png);
+}
+
+.orange, .premiumIcon, .btn-primary, .button-primary {
+    background-color: var(--ph-accent-color) !important;
+    border-color: var(--ph-accent-color) !important;
+}
+a:hover {
+    color: var(--ph-accent-color) !important;
+}
+
+body {
+    background-color: var(--ph-bg-color) !important;
+    color: var(--ph-text-color) !important;
+}
+
+.nav a.active {
+    border-bottom: 2px solid var(--ph-border-color) !important;
+}
+
+/* Logo */
+@supports (display:grid) {
+    html.supportsGridLayout #header #headerWrapper #headerContainer .logo .logoWrapper a img {
+        content: var(--logo-url) !important;
+    }
+}
+
+/* VERIFICATION */
+#modalWrapMTubes.containerMTubes.ageDisclaimer .modalMTubes {
+    box-shadow: 0 0 40px 5px rgb(157 136 136 / 15%) !important;
+    background-color: var(--ph-bg-color) !important;
+    border-radius: 5px;
+}
+
+#modalWrapMTubes.containerMTubes.ageDisclaimer .modalMTubes .contentMTubes img.logoImg {
+    content: var(--logo-url) !important;
+}
+
+#modalWrapMTubes.containerMTubes.ageDisclaimer.uiSwap .modalMTubes .contentMTubes .greyButton {
+    border: 0px solid #1f1f1f !important;
+    border-radius: 30px !important;
+}
+
+
+div.paginationGated ul li.page_next a, div.paginationGated ul li.page_previous a {
+    background-color: var(--ph-accent-color) !important;
+    color: #fff !important;
+    padding: 0 20px;
+    width: auto;
+    line-height: 55px;
+    border: 0;
+}
+
+div.paginationGated ul li.page_current span {
+    line-height: 49px;
+    color: #fff;
+    background: #151515;
+    border: 3px solid var(--ph-accent-color) !important;
+
+}
+
+
+div.pagination3 ul li.page_current span {
+    background: var(--ph-accent-color) !important;
+
+}
+
+@supports (display:grid) {
+    html.supportsGridLayout #header #headerMenuContainer #headerMainMenuInner ul#headerMainMenu>li>a:not(.eudsaTabIcon).active span.activeLine, html.supportsGridLayout #header #headerMenuContainer #headerMainMenuInner ul#headerMainMenu>li>div.positionRelative>a:not(.eudsaTabIcon).active span.activeLine {
+        background: var(--ph-accent-color) !important;
+
+    }
+}
+
+#header #headerContainer #topRightProfileMenu #notificationBox a.titleHeaderLink.viewAllLink:hover, #header #headerContainer #topRightProfileMenu .notifications-list-holder a.titleHeaderLink.viewAllLink:hover {
+    color: var(--ph-accent-color) !important;
+}
+
+#main-container #hd-leftColVideoPage .video-wrapper {
+    background: transparent !important;
+}
+
+#main-container #hd-leftColVideoPage .video-wrapper .title-container {
+    padding: 10px 10px 12px;
+    background-color: transparent !important;
+}
+
+#main-container #hd-leftColVideoPage .video-wrapper .video-actions-container {
+    padding: 25px 10px 15px;
+    background: transparent !important;
+    border-bottom: 1px solid #1b1b1b;
+}
+
+.mgp_progressElapsed {
+    background-color: var(--ph-accent-color) !important;
+}
+
+.mgp_autoplay.mgp_active .mgp_apBarFront {
+    background-color: var(--ph-accent-color) !important;
+}
+
+.mgp_volumeFront {
+    background-color: var(--ph-accent-color) !important;
+}
+
+html.supportsGridLayout.fluidContainer #main-container.vpContainer #vpContentContainer .videoGridTabs li {
+    display: inline-block;
+    color: #fff;
+    font-size: 14px;
+    padding: 9px 18px;
+    padding: 10px 15px;
+    background-color: #151515;
+    font-size: 15px;
+    color: #fff;
+    cursor: pointer;
+    border-radius: 20px;
+    border: 2px solid #212121;
+    transition: background-color .5s cubic-bezier(.05, 0, 0, 1);
+    margin-right: 10px;
+}
+
+html.supportsGridLayout.fluidContainer #main-container.vpContainer #vpContentContainer .videoGridTabs li.active {
+    border-radius: 20px !important;
+    background-color: transparent !important;
+    border: 2px solid var(--ph-accent-color) !important;
+
+}
+
+#main-container #hd-leftColVideoPage .video-wrapper .video-actions-container .video-actions-tabs .video-action-tab.about-tab .show-more-btn {
+    display: inline-block;
+    position: absolute;
+    left: 44%;
+    bottom: -10px;
+    padding: 3px 15px;
+    background: #1b1b1b !important;
+    color: #969696;
+    cursor: pointer;
+    text-transform: uppercase;
+    font-weight: 700;
+    border-radius: 15px !important;
+}
+
+#main-container #hd-leftColVideoPage .video-wrapper.relatedVideos .loadMoreVideosCenter, #main-container #hd-leftColVideoPage .video-wrapper.relatedVideos div#loadMoreRelatedVideosCenter, #main-container .latestThumbDesign.recommendedVideos .loadMoreVideosCenter, #main-container .latestThumbDesign.recommendedVideos div#loadMoreRelatedVideosCenter {
+    display: inline-block;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: -10px;
+    padding: 3px 15px;
+    color: #969696;
+    cursor: pointer;
+    text-transform: uppercase;
+    background: #1b1b1b !important;
+    font-weight: 700;
+    border-radius: 15px !important;
+}
+
+@media only screen and (max-width: 1341px) {
+    html.supportsGridLayout.fluidContainer #main-container.vpContainer #vpContentContainer #under-player-comments #mainCommentForm div.taggablePlaceholder {
+        background: #2d2c2c !important;
+    }
+}
+
+#cmtWrapper .tail {
+    border-color: transparent #2d2c2c transparent transparent !important;
+}
+
+#main-container #hd-leftColVideoPage .video-wrapper .video-info-row .userActions .videoSubscribeButton a.joinBtn {
+    background-color: var(--ph-accent-color) !important;
+    border-color: var(--ph-accent-color) !important;
+    color: #000;
+    font-weight: 700;
+    margin: 0;
+    padding: 0 10px;
+    font-size: 14px;
+    display: none;
+}
+
+#desktopNavigation .hamburgerIcon {
+    color: var(--ph-accent-color) !important;
+    font-size: 22px;
+    pointer-events: none;
+}
+
+#header #headerMenuContainer #headerMainMenuInner ul#headerMainMenu>li .wideDropdown {
+    display: none;
+    position: absolute;
+    left: 0;
+    width: 100%;
+    border-top: 1px solid var(--ph-accent-color) !important;
+    border-bottom: 1px solid var(--ph-accent-color) !important;
+    background: var(--ph-bg-color) !important;
+    z-index: 2;
+}
+
+/* GIFS */
+
+.relatedGif {
+    border: 1px solid #333 !important;
+    border-radius: 15px !important;
+    z-index: 3;
+}
+
+.relatedGif .title {
+    background: #181818 !important;
+    padding: 15px 10px !important;
+    font-size: 16px !important;
+    border-radius: 15px 15px 0px 0px !important;
+}
+
+div.js_taggable {
+    background: #2d2c2c !important;
+}
+
+html.supportsGridLayout #gifWrap .gifColumnRight section.relatedGif .content {
+    background: #181818 !important;
+}
+
+#leftMenu .handle3, #notificationBox .handle3, #searchesWrapper .handle3 {
+    cursor: pointer;
+    background: var(--ph-accent-color) !important;
+}
+
+aside#leftMenu div.menuSection #recommendSwitch.checkboxToggle:checked+label, aside#leftMenu div.menuSection #recommendSwitch.checkboxToggle:focus:checked+label {
+    background-color: var(--ph-accent-color) !important;
+}
+
+#main-container #hd-leftColVideoPage .video-wrapper .video-info-row .userActions .videoSubscribeButton.updatedStyledBtn button:hover {
+    border-color: var(--ph-accent-color) !important;
+}
+
+#header #headerMenuContainer #headerMainMenuInner ul#headerMainMenu>li .wideDropdown.categories .leftPanel:before {
+    background: transparent !important;
+}
+
+.preloadLine {
+    background: var(--ph-accent-color) !important;
+}
+
+#cmtWrapper.videoViewPage #cmtContent .commentBlock .userWrap>.boxUserComments .usernameLink, #cmtWrapper.videoViewPage #cmtContent .commentBlock .userWrap>.date .usernameLink, #cmtWrapper.videoViewPage #cmtContent .commentBlock .userWrap>.usernameWrap .usernameLink, #cmtWrapper.videoViewPage #cmtContent .userWrap>.boxUserComments .usernameLink, #cmtWrapper.videoViewPage #cmtContent .userWrap>.date .usernameLink, #cmtWrapper.videoViewPage #cmtContent .userWrap>.usernameWrap .usernameLink {
+    color: #ababab !important;
+}
+
+#header #headerContainer #topRightProfileMenu .menuWrapper.updatedUserMenu .topUserOptions a.blueEffect .iconHolder {
+    box-shadow: 0 0 12px 0 #37373780 !important;
+}
+
+#main-container #hd-leftColVideoPage .video-wrapper {
+    background: transparent !important;
+}
+
+#main-container div.hd-videos_wrapper#under-player-playlists>div {
+    background: transparent !important;
+    box-shadow: none;
+}
+
+html.supportsGridLayout.fluidContainer #main-container.vpContainer #vpContentContainer #under-player-comments #cmtContent .commentBtn.loadMore.showMoreCommentsBtn span:nth-of-type(2) {
+    background: #1b1b1b !important;
+    border-radius: 15px !important;
+}
+
+.amateurModel #mainMenuProfile ul.mainMenu li.active, .claimed #mainMenuProfile ul.mainMenu li.active, .claimedFanclub #mainMenuProfile ul.mainMenu li.active {
+    border-bottom: 2px solid var(--ph-border-color) !important;
+}
+
+.amateurModel #mainMenuProfile .userButtonsMenu .communityMessage a:hover, .amateurModel #mainMenuProfile .userButtonsMenu .communityMessage button:hover, .claimed #mainMenuProfile .userButtonsMenu .communityMessage a:hover, .claimed #mainMenuProfile .userButtonsMenu .communityMessage button:hover, .claimedFanclub #mainMenuProfile .userButtonsMenu .communityMessage a:hover, .claimedFanclub #mainMenuProfile .userButtonsMenu .communityMessage button:hover {
+    border-color: var(--ph-border-color) !important;
+}
+
+html.supportsGridLayout.fluidContainer .topProfileHeader #avatarPicture img {
+    border-radius: 100px !important;
+}
+
+#mainMenuProfile .userButtonsMenu .communityMessage a, .claimedFanclub #mainMenuProfile .userButtonsMenu .communityMessage button {
+    background-color: #333333 !important;
+    border: 1px solid #333333 !important;
+    border-radius: 10px !important;
+    color: #c6c6c6 !important;
+}
+
+.amateurModel #mainMenuProfile .userButtonsMenu .userButtons .updatedStyledBtn .inboxButton, .amateurModel #mainMenuProfile .userButtonsMenu .userButtons .updatedStyledBtn .userFilter.shareDropdown .dropdownTrigger.profileShareBtn, .amateurModel #mainMenuProfile .userButtonsMenu .userButtons .updatedStyledBtn .usersInteractionBtn, .amateurModel #mainMenuProfile .userButtonsMenu .userButtons .updatedStyledBtn button.buttonBase, .amateurModel #mainMenuProfile .userButtonsMenu .userButtons .updatedStyledBtn#bSendMessage.buttonBase, .claimed #mainMenuProfile .userButtonsMenu .userButtons .updatedStyledBtn .inboxButton, .claimed #mainMenuProfile .userButtonsMenu .userButtons .updatedStyledBtn .userFilter.shareDropdown .dropdownTrigger.profileShareBtn, .claimed #mainMenuProfile .userButtonsMenu .userButtons .updatedStyledBtn .usersInteractionBtn, .claimed #mainMenuProfile .userButtonsMenu .userButtons .updatedStyledBtn button.buttonBase, .claimed #mainMenuProfile .userButtonsMenu .userButtons .updatedStyledBtn#bSendMessage.buttonBase, .claimedFanclub #mainMenuProfile .userButtonsMenu .userButtons .updatedStyledBtn .inboxButton, .claimedFanclub #mainMenuProfile .userButtonsMenu .userButtons .updatedStyledBtn .userFilter.shareDropdown .dropdownTrigger.profileShareBtn, .claimedFanclub #mainMenuProfile .userButtonsMenu .userButtons .updatedStyledBtn .usersInteractionBtn, .claimedFanclub #mainMenuProfile .userButtonsMenu .userButtons .updatedStyledBtn button.buttonBase, .claimedFanclub #mainMenuProfile .userButtonsMenu .userButtons .updatedStyledBtn#bSendMessage.buttonBase {
+    background-color: #333333 !important;
+    border: 1px solid #333333 !important;
+    border-radius: 10px !important;
+    color: #c6c6c6 !important;
+}
+
+.amateurModel #mainMenuProfile ul.mainMenu li:hover, .claimed #mainMenuProfile ul.mainMenu li:hover, .claimedFanclub #mainMenuProfile ul.mainMenu li:hover {
+    background-color: inherit;
+    border-bottom: 2px solid var(--ph-border-color) !important;
+}
+
+html.supportsGridLayout.fluidContainer #main-container.vpContainer #vpContentContainer .videoGridTabs {
+    margin-top: 30px !important;
+}
+
+#main-container #hd-leftColVideoPage .video-wrapper .video-info-row .userActions .videoSubscribeButton a.joinBtn, #main-container #hd-leftColVideoPage .video-wrapper .video-info-row .userActions .videoSubscribeButton button {
+    min-width: 220px;
+    padding: 0;
+    font-style: normal;
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 42px;
+    text-align: center;
+    box-sizing: border-box;
+    cursor: pointer;
+    float: left;
+    vertical-align: middle;
+    background-color: #333333 !important;
+    border: 1px solid #333333 !important;
+    border-radius: 10px !important;
+    color: #c6c6c6 !important;
+    margin-right: 0;
+    margin-left: 0;
+}
+
+html.supportsGridLayout #main-container #vpContentContainer:not(.premiumLocked) #hd-leftColVideoPage .video-wrapper .video-actions-menu .allActionsContainer {
+    margin-top: 15px !important;
+}
+
+.subscribeButton.failed button, .subscribeButton.loggedOut button, .subscribeButton.subscribe button {
+    background: var(--ph-accent-color) !important;
+    color: #000;
+}
+
+.sectionChannelsWrapper ul.subFilterList li {
+    font-weight: 700 !important;
+    display: inline-block !important;
+    padding: 10px 15px !important;
+    background-color: #151515 !important;
+    font-size: 15px !important;
+    color: #fff;
+    border-radius: 20px !important;
+    border: 2px solid #212121 !important;
+    transition: background-color .5s cubic-bezier(.05, 0, 0, 1) !important;
+    margin-right: 10px !important;
+}
+
+.sectionChannelsWrapper ul.subFilterList li.active {
+    background: transparent !important;
+    border-radius: 20px !important;
+    border: 2px solid var(--ph-accent-color) !important;
+}
+
+@media only screen and (max-width: 1350px) {
+    #channelsProfile .header .cover #avatarPicture img {
+        border-radius: 100px !important;
+        margin-bottom: 40px !important;
+    }
+}
+
+.relatedChannelsWrapper #relatedChannelsCarousel ul.channels div.description .subscribeButton button:hover {
+    color: var(--ph-accent-color) !important;
+    border-color: var(--ph-accent-color) !important;
+}
+
+#channelsProfile #channelsBody .leftSide .joinWrapper a {
+display: none !important;
+}
+
+#mainMenuProfile ul li.active span {
+    color: var(--ph-accent-color) !important;
+}
+
+.topProfileHeader .infoBoxes .infoBox {
+    background: #292929 !important;
+    border: 1px solid #292929 !important;
+    border-radius: 8px !important;
+}
+
+
+@media only screen and (max-width: 1349px) {
+    html.supportsGridLayout.fluidContainer .amateurModel .bottomGradient, html.supportsGridLayout.fluidContainer .claimed .bottomGradient {
+        bottom: -3px !important;
+    }
+
+    @media only screen and (max-width: 1349px) {
+    html.supportsGridLayout.fluidContainer .amateurModel .topProfileHeader .coverImage, html.supportsGridLayout.fluidContainer .claimed .topProfileHeader .coverImage {
+        padding-bottom: 16.5% !important;
+    }
+}
+}
+
+.amateurModel .topProfileHeader .coverImage .infoBoxes .infoBox, .claimed .topProfileHeader .coverImage .infoBoxes .infoBox, .claimedFanclub .topProfileHeader .coverImage .infoBoxes .infoBox {background-color: transparent !important;border: 0;margin-left: 10px !important;backdrop-filter: blur(15px) !important;}
+.amateurModel .topProfileHeader .bottomDescription.bio, .amateurModel .topProfileHeader .bottomInfo.bio, .claimed .topProfileHeader .bottomDescription.bio, .claimed .topProfileHeader .bottomInfo.bio, .claimedFanclub .topProfileHeader .bottomDescription.bio, .claimedFanclub .topProfileHeader .bottomInfo.bio {background: linear-gradient(to bottom, transparent 0, #00000000 100%) !important;}
+.feedInfoOwn:before {background: var(--ph-accent-color) !important;}
+#topProfileHeader #avatarPicture img {border: 2px solid #1b1b1b !important;border-radius: 100px !important;}
+#searchSuggestions, #searchesWrapper, ul.ui-autocomplete {background-color: #00000000 !important;backdrop-filter: blur(20px) !important;}
+#searchSuggestions .scrollableTabsContainer ul li.active, #searchesWrapper .scrollableTabsContainer ul li.active {background-color: #35353500 !important;border-radius: 20px !important;border: 2px solid #353535 !important;}
+#searchSuggestions .pornstarSearchesListWrapper a.viewAll, #searchesWrapper .pornstarSearchesListWrapper a.viewAll, ul.ui-autocomplete .pornstarSearchesListWrapper a.viewAll {color: #a1a1a1 !important;background: #3d3c3c !important;    text-decoration: none !important;border-radius: 5px !important;padding: 3px !important;}
+#searchSuggestions .recentSearchesListWrapper div.label .clearAllBtn, #searchesWrapper .recentSearchesListWrapper div.label .clearAllBtn, ul.ui-autocomplete .recentSearchesListWrapper div.label .clearAllBtn {
+    background: #3d3c3c !important;
+    padding: 3px !important;
+    right: 25px !important;
+    border-radius: 5px !important;
+}

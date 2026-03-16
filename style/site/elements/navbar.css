@@ -1,0 +1,40 @@
+@supports (display:grid) {
+    html.supportsGridLayout #header #headerWrapper {
+        width: 100% !important;
+        padding: 0 !important;
+        position: fixed !important;
+        top: 0 !important;
+        z-index: 9999 !important;
+    }
+    html.supportsGridLayout #header #headerMenuContainer #headerMainMenuInner {
+        height: 5% !important;
+        width: 100% !important;
+        z-index: 9998 !important;
+        display: grid !important;
+        margin-top: 58px !important;
+        position: fixed !important;
+        top: 0 !important;
+    }
+    /* Ajustement du contenu pour ne pas être caché sous la navbar fixée */
+    body {
+        padding-top: 100px !important;
+    }
+}
+
+.wrapper {
+    position: relative;
+    z-index: 1;
+    margin-top: -80px;
+}
+
+@supports (display:grid) {
+    html.supportsGridLayout #header #headerMenuContainer #headerMainMenuInner ul#headerMainMenu>li .wideDropdown {
+        top: 45px !important;
+    }
+}
+
+@supports (display:grid) {
+    html.supportsGridLayout #header #headerMenuContainer #headerMainMenuInner ul#headerMainMenu>li>a:not(.eudsaTabIcon).active span.activeLine, html.supportsGridLayout #header #headerMenuContainer #headerMainMenuInner ul#headerMainMenu>li>div.positionRelative>a:not(.eudsaTabIcon).active span.activeLine {
+        top: 23px !important;
+    }
+}

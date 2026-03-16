@@ -1,0 +1,5 @@
+@media only screen and (max-width: 1341px) {
+    html.supportsGridLayout.fluidContainer #main-container.vpContainer #vpContentContainer #under-player-comments {
+        display: none !important;
+    }
+}
